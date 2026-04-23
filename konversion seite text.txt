@@ -1,0 +1,163 @@
+Zusammenfassung
+Zielvorhaben für Gruppe 1
+Ergebnisse
+13
+Kontakte
+
+2
+
+Klicks auf externe Links
+
+10
+
+Anruf-Leads
+
+1
+
+Zielvorhaben für Gruppe 2
+Ergebnisse
+3
+Ergebniswert
+0,85 
+Lead-Formulare senden
+
+3
+
+Zielvorhaben für Gruppe 3
+Ergebnisse
+—
+Sie erfassen hier derzeit keine Zielvorhaben. Wenn Sie ein neues Zielvorhaben hinzufügen möchten, können Sie eine neue primäre Conversion-Aktion erstellen.
+
+Alle Zielvorhaben
+Optimierung des Kundenlebenszyklus
+Wenn Sie die Kundenakquisition verwenden möchten, müssen Sie in mindestens einem Werbenetzwerk ein Zielgruppensegment mit mindestens 1.000 aktiven Mitgliedern angeben, um Bestandskunden identifizieren zu können.
+
+Wenn Sie Ihre Gebote für inaktive Kunden anpassen möchten, ist in mindestens einem Werbenetzwerk ein Zielgruppensegment mit wenigstens 1.000 aktiven Mitgliedern erforderlich, damit Bestandskunden identifiziert werden können.
+
+Kontostandard
+Lead-Formular senden
+Kampagnen
+7 von 7
+Primäre Conversion-Aktionen
+5
+Status
+Überprüfung erforderlich
+
+Callback Lead Direkt
+Primäre Zahlungsmethode
+Website
+1,00
+0,00
+Aktiv
+Kontaktformular
+Primäre Zahlungsmethode
+Website
+1,00
+0,00
+Aktiv
+www.innenside.com (web) generate_lead
+Primäre Zahlungsmethode
+Website (Google Analytics (GA4))
+1,00
+0,85
+Aktiv
+Lead-Formular senden
+Primäre Zahlungsmethode
+Website
+0,00
+0,00
+Inaktiv
+www.innenside.com (web) click_callback
+Primäre Zahlungsmethode
+Website (Google Analytics (GA4))
+0,00
+0,00
+Keine kürzlich erfassten Conversions
+www.innenside.com (web) form_submit_validated
+Sekundär
+Website (Google Analytics (GA4))
+0,00
+0,00
+Keine kürzlich erfassten Conversions
+Zeilen anzeigen:
+10
+1 bis 6 von 6
+Kontostandard
+Anruf-Lead
+Kampagnen
+5 von 7
+Primäre Conversion-Aktionen
+1
+Status
+Überprüfung erforderlich
+
+Click-to-Call
+Primäre Zahlungsmethode
+Anruf über Anzeigen
+1,00
+0,00
+Überprüfung erforderlich
+1 bis 1 von 1
+Kontostandard
+Kontakt
+Kampagnen
+7 von 7
+Primäre Conversion-Aktionen
+3
+Status
+Überprüfung erforderlich
+
+Whatsapp
+Primäre Zahlungsmethode
+Website
+1,00
+0,00
+Aktiv
+www.innenside.com (web) click_whatsapp
+Primäre Zahlungsmethode
+Website (Google Analytics (GA4))
+1,00
+1,00
+Aktiv
+Сlick auf Email
+Primäre Zahlungsmethode
+Website
+0,00
+0,00
+Überprüfung erforderlich
+Kontakt (Seitenaufbau https://innenside.com)
+Sekundär
+Website
+381,00
+24,00
+Aktiv
+Kontakt (Seitenaufbau innenside.com/de/kontakt)
+Sekundär
+Website
+12,00
+1,00
+Aktiv
+1 bis 5 von 5
+Engagement
+Kampagnen
+0 von 7
+Primäre Conversion-Aktionen
+0
+Status
+Falsch konfiguriert
+
+Klick auf externen Link
+Kampagnen
+0 von 7
+Primäre Conversion-Aktionen
+1
+Status
+Aktiv
+
+Klick - Start HeyFlow
+Primäre Zahlungsmethode
+Website
+12,00
+0,00
+Aktiv
+1 bis 1 von 1
